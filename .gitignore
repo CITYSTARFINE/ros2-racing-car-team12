@@ -1,0 +1,12 @@
+build/
+install/
+log/
+managed_components/
+sdkconfig
+sdkconfig.old
+.env
+.env.*
+__pycache__/
+*.pyc
+*.key
+*.pem
